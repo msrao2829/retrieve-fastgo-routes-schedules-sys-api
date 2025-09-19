@@ -1,0 +1,26 @@
+http:
+  listener:
+    port: "9082"
+    host: "localhost"
+  requester:
+    host: "localhost"
+    port: "8082"
+    routesPath: "fastGo/routes"
+    schedulesPath: "fastGo/schedules"
+db:
+  oracle:
+    host: "localhost"
+    port: "1521"
+    user: "admin"
+    password: "admin"
+    instance: ""
+    service: ""
+    
+snowflake:
+  accountName: "FKGRCCP-ES23892"
+  warehouse: "COMPUTE_WH"
+  database: "MSTECH"
+  schema: "BFS"
+  user: "msrao2829"
+  password: "Deloitte@266227"
+  role: "ACCOUNTADMIN"
